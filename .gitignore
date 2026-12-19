@@ -1,0 +1,6 @@
+.idea/
+venv/
+__pycache__/
+*.mp4
+*.pt
+*.zip
